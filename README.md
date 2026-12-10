@@ -112,6 +112,103 @@ You can try GLX SFTP free for 14 days with all features. After that your favouri
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of GLX SFTP **0.1.7** (08.12.2026).
+
+### 🔌 4 protocols and 3 ways to log in
+
+| Protocol | Default port | Used for |
+|---|---|---|
+| **SFTP (SSH)** | 22 | files and SSH terminal in one connection |
+| **FTP** (unencrypted) | 21 | simple web space without SSH |
+| **FTPS** (TLS, explicit) | 21 | web space, encrypted |
+| **FTPS implicit** | 990 | older FTPS servers |
+
+- 🔑 **Log in with:** password, the server's keyboard prompt (keyboard-interactive) or a key file with passphrase. Keys: **PuTTY (.ppk)** and **OpenSSH** (for example id_rsa, id_ed25519).
+- 🛡️ **Fingerprint:** on the first connection GLX SFTP remembers the server's fingerprint, for FTPS the certificate. If the server answers differently later, it does not connect.
+- 🔒 **Passwords** are stored encrypted by Windows. Leave the field empty and GLX SFTP asks when connecting.
+
+Every connection has: name, folder in the favorites, protocol, server, port, user, login, start folder on the server, its own terminal design, its own icon and a note.
+
+### 📥 Import servers from 7 programs
+
+| Program | Where GLX SFTP reads from |
+|---|---|
+| **PuTTY** | Windows registry or exported .reg file |
+| **KiTTY** | Windows registry or exported .reg file |
+| **MobaXterm** | MobaXterm.ini or exported .mxtsessions file |
+| **WinSCP** | Windows registry or WinSCP.ini |
+| **FileZilla** | Site Manager (sitemanager.xml) |
+| **Cyberduck** | bookmarks folder (.duck files) |
+| **OpenSSH** | `config` file in the .ssh folder |
+
+Tick what you want to import; the folders from the old program are kept.
+
+### 📤 Export servers in 7 formats
+
+GLX SFTP (.json) · PuTTY / KiTTY (.reg) · MobaXterm (.mxtsessions) · WinSCP (.ini) · FileZilla (.xml) · Cyberduck (.duck) · OpenSSH (config). Passwords are never passed on.
+
+### 🪟 Two panes, three views
+
+Every connection opens in its own tab. Each of the two panes shows one of:
+
+| View | Content |
+|---|---|
+| 💻 **PC** | files on your computer, with "This PC" and all drives |
+| 🖧 **Server** | files on the server |
+| ⌨️ **Terminal** | SSH terminal (SFTP only) |
+
+"Swap left and right" switches the sides; drag the divider with the mouse.
+
+### 📁 Files
+
+- **Transfer:** upload, upload folder, download, drag between the panes and from Windows Explorer, straight into a subfolder if you like
+- **Safe upload:** first under a temporary name, so there is never half a file on the server
+- **Transfer bar:** progress, speed, time left, every transfer can be cancelled on its own
+- **File already exists?** Overwrite, put a new file with a number next to it, or ask every time
+- **Manage:** new folder, rename, delete (to the recycle bin on the PC), reload, show hidden files (for example .htaccess)
+- **Change permissions:** owner, group, others each with read, write, execute, also as a number like 644
+- **Edit on the server:** double-click opens the file in your program; after saving, GLX SFTP asks whether the change should go to the server
+
+### ⌨️ Terminal
+
+- **12 terminal designs:** GLX Neon · Classic · Solarized dark · Solarized light · Monokai · Dracula · Nord · Gruvbox · One Dark · Matrix · Amber · Paper
+- **9 fonts:** Cascadia Mono · Consolas · Lucida Console · Courier New · JetBrains Mono · Fira Code · Source Code Pro · Menlo · SF Mono
+- **3 cursors:** block, bar, underline, blinking or steady
+- Works with full-screen programs such as nano, htop or mc. Selected text goes straight to the clipboard, right-click pastes.
+- Every server can get its own terminal design.
+
+### 🖼️ Icons
+
+- **More than 300 icons** in 9 categories: Computer · Colors · Company · Internet · Menu · Folders · Security · Systems · Tools
+- Own libraries with your own images: PNG, SVG, ICO, JPG, GIF, WEBP, BMP. Whole folders can be imported, subfolders become categories.
+- Every server, every favorites folder and every button in the top bar can get its own icon.
+
+### ⚙️ Settings (7 pages)
+
+| Page | What you set |
+|---|---|
+| **Design** | 12 program designs: GLX Neon · Dark · Light · Black · Ocean · Forest · Sunset · Ruby · Sand · Lavender · Silbermuschel · High contrast |
+| **Language** | German or English |
+| **Terminal** | design, font, font size (10 to 24 pt), cursor, blinking |
+| **Files** | download folder (default: Downloads) or choose every time, open the folder afterwards, show hidden files, double-click on a file (open and edit, or download), what happens with existing files |
+| **Menu icons** | own icon for every button at the top, "All to default" |
+| **License** | enter GLX token, status, valid until |
+| **Updates** | check on start, digitally signed updates, going back to an older version through the setup |
+
+### 📖 Built-in help
+
+12 topics with search: First steps · Favorites and folders · Setting up a connection · Files · Two panes: PC, server, terminal · FTP and FTPS · Importing and exporting servers · Editing files · Terminal and designs · Own icons · Keyboard shortcuts · License and updates.
+
+### 🤝 Working together
+
+**GLX Note** is laid out exactly like GLX SFTP and has the same 12 program designs. There is a separate Mac version, **GLX SFTP macOS**.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)
