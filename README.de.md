@@ -138,6 +138,19 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX SFTP gehört zu diesen GLX Programmgruppen:
+
+**GLX SFTP** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-sftp&type=repositories)
+- [GLX SFTP macOS](https://github.com/Dreamdancer100/GLX-SFTP-macOS) – SFTP-, SSH-, FTP- und FTPS-Programm für macOS
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. Alle Rechte vorbehalten.  
